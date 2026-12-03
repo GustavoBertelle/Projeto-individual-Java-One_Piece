@@ -11,7 +11,7 @@ import javax.swing.SwingUtilities;
 import java.util.Locale;
 
 public class Main {
-    public static void main(String[] args) {
+    public static void main(String[] awrgs) {
         Locale.setDefault(Locale.of("pt", "BR"));
         SwingUtilities.invokeLater(() -> {
             Tema.aplicar();

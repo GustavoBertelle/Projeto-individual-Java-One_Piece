@@ -28,13 +28,13 @@ java -jar target/one-piece-gerenciador.jar
 
 ### Escolhendo o banco (arquivo `db.properties`)
 
-O padrão é `db.tipo=h2`: o banco é criado sozinho na pasta `dados/`, ao lado de onde o programa roda.
+O padrão é `db.tipo=mysql`: o programa usa o **MySQL instalado na sua máquina** (`localhost:3306`, banco `onePiece`). O H2 (arquivo local em `dados/`) continua disponível com `db.tipo=h2`, só para testes sem MySQL.
 
-Para usar **MySQL**:
+Para usar o **MySQL**:
 
 1. Tenha um servidor MySQL 8 ligado.
-2. Em `src/main/resources/db.properties`, troque para `db.tipo=mysql` e preencha `mysql.usuario` e `mysql.senha`. (Dá para colocar uma cópia do arquivo na pasta onde o programa roda; ela tem prioridade.)
-3. Abra o programa. O banco `onepiece` e as tabelas são criados automaticamente. O arquivo `schema.sql` também pode ser rodado à mão no MySQL Workbench.
+2. Em `src/main/resources/db.properties`, confira `mysql.usuario` e preencha `mysql.senha` com a senha do seu MySQL. (Dá para colocar uma cópia do arquivo na pasta onde o programa roda; ela tem prioridade.)
+3. Abra o programa. O banco `onePiece` e as tabelas são criados automaticamente. O script `sql/script.sql` (cria o banco e as tabelas) também pode ser rodado à mão no MySQL Workbench.
 
 Se a conexão falhar, o programa mostra uma mensagem explicando e fecha.
 

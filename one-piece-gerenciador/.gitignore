@@ -1,0 +1,5 @@
+target/
+dados/
+out/
+.idea/
+*.iml
